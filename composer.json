@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/birthday",
     "description": "This datatype stores the date in the format of YYYY-MM-DD in the data_text field",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -22,7 +22,7 @@
         }
     ],
     "require": {
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "replace": {
         "netgen/birthday": "self.version"
@@ -31,6 +31,7 @@
         "se7enxweb/xrowextract": "Needed only by the csv export handler, which extends XrowBaseHandler. Everything else in this extension works without it."
     },
     "extra": {
+        "exponential-extension-name": "birthday",
         "ezpublish-legacy-extension-name": "birthday"
     }
 }
