@@ -31,6 +31,7 @@
         "se7enxweb/xrowextract": "Needed only by the csv export handler, which extends XrowBaseHandler. Everything else in this extension works without it."
     },
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "birthday",
         "ezpublish-legacy-extension-name": "birthday"
     }
